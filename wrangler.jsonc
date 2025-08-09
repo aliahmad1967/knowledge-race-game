@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "019888d5-ddec-7736-9971-a88a8dc95850",
+  "main": "./src/worker/index.ts",
+  "compatibility_date": "2025-06-17",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": {
+    "enabled": true,
+  },
+  "upload_source_maps": true,
+  "assets": {
+    "not_found_handling": "single-page-application",
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "019888d5-ddec-7736-9971-a88a8dc95850",
+      "database_id": "019888d5-ddec-7736-9971-a88a8dc95850",
+    },
+  ],
+  "vars": {
+    "GOOGLE_SERVICE_ACCOUNT_KEY": ""
+  }
+}
